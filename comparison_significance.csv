@@ -1,0 +1,17 @@
+uci_feature,uci_p_value,uci_direction,voice_feature,voice_p_value,voice_direction,direction_match
+MDVP:Fo(Hz),0.085723,HC>PD,praat_F0_mean,0.026749,PD>HC,NO
+MDVP:Fhi(Hz),0.085723,HC>PD,praat_F0_max,0.079724,PD>HC,NO
+MDVP:Flo(Hz),0.103547,HC>PD,praat_F0_min,0.021979,PD>HC,NO
+MDVP:Jitter(%),0.018738,PD>HC,praat_jitter_local,0.748073,HC>PD,NO
+MDVP:Jitter(Abs),0.048584,PD>HC,praat_jitter_local_abs,0.235816,HC>PD,NO
+MDVP:RAP,0.008381,PD>HC,praat_jitter_rap,0.623268,HC>PD,NO
+MDVP:PPQ,0.008423,PD>HC,praat_jitter_ppq5,0.839052,HC>PD,NO
+Jitter:DDP,0.009608,PD>HC,praat_jitter_ddp,0.626624,HC>PD,NO
+MDVP:Shimmer,0.005714,PD>HC,praat_shimmer_local,0.831683,HC>PD,NO
+MDVP:Shimmer(dB),0.003424,PD>HC,praat_shimmer_local_dB,0.619927,HC>PD,NO
+Shimmer:APQ3,0.014779,PD>HC,praat_shimmer_apq3,0.973625,HC>PD,NO
+Shimmer:APQ5,0.009011,PD>HC,praat_shimmer_apq5,0.943519,HC>PD,NO
+MDVP:APQ,0.001999,PD>HC,praat_shimmer_apq11,0.928494,HC>PD,NO
+Shimmer:DDA,0.01348,PD>HC,praat_shimmer_dda,0.973625,HC>PD,NO
+NHR,0.017691,PD>HC,praat_NHR_mean,0.606676,HC>PD,NO
+HNR,0.041287,HC>PD,praat_HNR_mean,0.973625,PD>HC,NO

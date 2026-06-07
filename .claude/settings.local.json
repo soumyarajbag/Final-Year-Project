@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Recurse)",
+      "Bash(Select-Object FullName)",
+      "Bash(Sort-Object FullName)",
+      "Bash(python -c \"import pandas as pd; df = pd.read_excel\\('Demographics_age_sex.xlsx'\\); print\\(df.head\\(20\\)\\); print\\('\\\\nColumns:', df.columns.tolist\\(\\)\\); print\\('\\\\nShape:', df.shape\\)\")",
+      "Bash(pip install *)",
+      "Bash(python -c \"import parselmouth; print\\('parselmouth ok'\\)\")",
+      "Bash(python -c \"import opensmile; print\\('opensmile ok'\\)\")",
+      "Bash(python -c \"import librosa; print\\('librosa ok'\\)\")",
+      "Bash(python -c ' *)",
+      "Bash(python step1_normalize_parkinsons.py)",
+      "Bash(python -c \"import pandas as pd; df=pd.read_csv\\('parkinsons_normalized.csv'\\); print\\('parkinsons_normalized.csv OK -', df.shape, '| spread1 range:', round\\(df.spread1.min\\(\\),4\\), '-', round\\(df.spread1.max\\(\\),4\\)\\)\")",
+      "Bash(python step2_extract_features.py)",
+      "Bash(python step3_normalize_voice.py)",
+      "Bash(python step4_compare_datasets.py)",
+      "Bash(pip show *)",
+      "Bash(findstr /R \"^Name: ^Version:\")"
+    ]
+  }
+}
