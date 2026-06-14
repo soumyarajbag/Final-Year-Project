@@ -16,7 +16,11 @@
       "Bash(python step3_normalize_voice.py)",
       "Bash(python step4_compare_datasets.py)",
       "Bash(pip show *)",
-      "Bash(findstr /R \"^Name: ^Version:\")"
+      "Bash(findstr /R \"^Name: ^Version:\")",
+      "Bash(python3:*)",
+      "Bash(tail:*)",
+      "Bash(ls -lh /Users/soumyarajbag/Documents/College/Final-Year-Project/*.csv)",
+      "Bash(wc:*)"
     ]
   }
 }

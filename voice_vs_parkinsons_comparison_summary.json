@@ -1,0 +1,79 @@
+[
+  {
+    "source": "parselmouth",
+    "source_rows": 81,
+    "reference_rows": 32,
+    "source_status_counts": {
+      "0": 41,
+      "1": 40
+    },
+    "reference_status_counts": {
+      "0": 8,
+      "1": 24
+    },
+    "shared_feature_count": 22,
+    "direction_matches": 3,
+    "direction_match_rate": 0.13636363636363635,
+    "mean_abs_hc_distance_by_feature": 0.27240181345443515,
+    "mean_abs_pd_distance_by_feature": 0.2628926115166851,
+    "hc_mean_vector_pearson": -0.046097902208331626,
+    "pd_mean_vector_pearson": 0.09441696687594595,
+    "delta_vector_pearson": -0.8874536205015979,
+    "delta_vector_spearman": -0.40272073073242076,
+    "source_hc_distance_to_reference_hc": 1.6191882420800559,
+    "source_hc_distance_to_reference_pd": 1.599587122235639,
+    "source_pd_distance_to_reference_hc": 1.5855634068052078,
+    "source_pd_distance_to_reference_pd": 1.5815162205174076,
+    "hc_centroid_closer_to_correct_reference_class": false,
+    "pd_centroid_closer_to_correct_reference_class": true,
+    "strong_source_features_abs_d_ge_0_5": [
+      "MDVP:Fo(Hz)"
+    ],
+    "matching_direction_features": [
+      "RPDE",
+      "spread2",
+      "PPE"
+    ]
+  },
+  {
+    "source": "opensmile",
+    "source_rows": 81,
+    "reference_rows": 32,
+    "source_status_counts": {
+      "0": 41,
+      "1": 40
+    },
+    "reference_status_counts": {
+      "0": 8,
+      "1": 24
+    },
+    "shared_feature_count": 22,
+    "direction_matches": 8,
+    "direction_match_rate": 0.36363636363636365,
+    "mean_abs_hc_distance_by_feature": 0.20218545780622765,
+    "mean_abs_pd_distance_by_feature": 0.1999553684857908,
+    "hc_mean_vector_pearson": 0.11828747082376231,
+    "pd_mean_vector_pearson": 0.26040075022692355,
+    "delta_vector_pearson": -0.773743240842429,
+    "delta_vector_spearman": -0.5924695982364446,
+    "source_hc_distance_to_reference_hc": 1.3231156476833426,
+    "source_hc_distance_to_reference_pd": 1.3051261225487565,
+    "source_pd_distance_to_reference_hc": 1.2697241595288813,
+    "source_pd_distance_to_reference_pd": 1.2699451038941558,
+    "hc_centroid_closer_to_correct_reference_class": false,
+    "pd_centroid_closer_to_correct_reference_class": false,
+    "strong_source_features_abs_d_ge_0_5": [
+      "MDVP:Fo(Hz)"
+    ],
+    "matching_direction_features": [
+      "Jitter:DDP",
+      "MDVP:Shimmer",
+      "Shimmer:APQ3",
+      "Shimmer:APQ5",
+      "MDVP:APQ",
+      "Shimmer:DDA",
+      "spread1",
+      "spread2"
+    ]
+  }
+]
